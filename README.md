@@ -1,7 +1,11 @@
 # 🍹 Cocktail Roulette: The Smart Barman & Party Assistant
 
 <div align="center">
-  <img src="docs/banner.jpeg" height="300" style="border-radius: 20px" />
+  <a href="https://alicanarmttt.github.io/cocktail-roulette/video.html">
+    <img src="docs/video-poster.jpg" width="100%" alt="Cocktail Roulette — Tanıtım Videosunu İzle" />
+  </a>
+  <br>
+  <sub>Oynatmak için görsele tıklayın (00:29 · Türkçe seslendirme).</sub>
   <br><br>
 
   <a href="https://reactnative.dev/">
